@@ -1,1 +1,1 @@
-# Data-Analyst---Prediction-Model
+# Data-Analyst-Prediction-Model
